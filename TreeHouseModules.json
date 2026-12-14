@@ -32,6 +32,70 @@
           "Description": "搜索自己已获得的称号并一键佩戴；同时显示客户端「即将完成」成就与进度。"
         }
       }
+    },
+    {
+      "InternalName": "SGTEngineSwitch",
+      "Author": "SGT",
+      "RepositoryURL": "https://github.com/SlunyuGuiT-L/SGT",
+      "Version": "1.0.0",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.2.0.5",
+      "File": "Modules/SGTEngineSwitch.dll",
+      "Sha256": "32DF682669104A412E6EE7FAEC91C0FD9739730D54697D2E7038CEA9BCE1ACE0",
+      "Localization": {
+        "Source": {
+          "Title": "SGT 战斗引擎切换",
+          "Description": "悬浮条快速选择 RSR、PromeRotation、AEAssist4、AEAssist3，并在已安装的引擎之间切换。"
+        }
+      }
+    },
+    {
+      "InternalName": "SGTQuickDiscard",
+      "Author": "SGT",
+      "RepositoryURL": "https://github.com/SlunyuGuiT-L/SGT",
+      "Version": "1.0.0",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.2.0.5",
+      "File": "Modules/SGTQuickDiscard.dll",
+      "Sha256": "E16686D4D67F30712CCB99A0F53DE8A47F14017EF0393F9EC77375B451450B05",
+      "Localization": {
+        "Source": {
+          "Title": "SGT 快速丢弃",
+          "Description": "背包网格框选一键丢弃，支持垃圾列表与热键清包。"
+        }
+      }
+    },
+    {
+      "InternalName": "SGTGilLedger",
+      "Author": "SGT",
+      "RepositoryURL": "https://github.com/SlunyuGuiT-L/SGT",
+      "Version": "1.0.0",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.2.0.5",
+      "File": "Modules/SGTGilLedger.dll",
+      "Sha256": "5AFA9BA5875FB6DFCDFD6A971B642EBDAADDE406A71E1F587ECC7093037E07F1",
+      "Localization": {
+        "Source": {
+          "Title": "SGT 金币账簿",
+          "Description": "自动记录金币收支并按市场、商店、传送、修理等场景归类。"
+        }
+      }
+    },
+    {
+      "InternalName": "SGTProductionBox",
+      "Author": "SGT",
+      "RepositoryURL": "https://github.com/SlunyuGuiT-L/SGT",
+      "Version": "1.0.0",
+      "ApiVersion": 1,
+      "MinimumOmniVersion": "1.2.0.5",
+      "File": "Modules/SGTProductionBox.dll",
+      "Sha256": "3BE6D032368223598AD1E6142CF6A57F168D449408E32ED4A5D5B1B1BF800C72",
+      "Localization": {
+        "Source": {
+          "Title": "SGT 生产规划",
+          "Description": "多清单生产规划：配方树、材料分类、一键 Artisan 制作。"
+        }
+      }
     }
   ]
 }

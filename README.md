@@ -1,11 +1,15 @@
 # SGT 的 Omni 在线模块
 
-这个仓库同时发布两个 Omni Toolbox 在线模块：
+这个仓库同时发布六个 Omni Toolbox 在线模块：
 
 | 模块 | InternalName | 说明 |
 |---|---|---|
 | SGT 自动喊话 | `SGTAutoShout` | 进本、通关、T 没开盾姿、四人本最终 BOSS 残血时自动发送可定制消息 |
 | SGT 称号搜索 | `SGTTitleSearch` | 搜索自己已获得的称号并一键佩戴，同时显示「即将完成」成就与进度 |
+| SGT 战斗引擎切换 | `SGTEngineSwitch` | 悬浮条快速在 RSR / PromeRotation / AEAssist4 / AEAssist3 之间切换 |
+| SGT 快速丢弃 | `SGTQuickDiscard` | 背包网格框选丢弃、垃圾列表、热键清包 |
+| SGT 金币账簿 | `SGTGilLedger` | 自动记录金币收支并按场景归类 |
+| SGT 生产规划 | `SGTProductionBox` | 多清单生产规划：配方树、材料分类、一键 Artisan 制作 |
 
 ## 安装
 
@@ -112,6 +116,10 @@ https://github.com/SlunyuGuiT-L/SGT
 ```text
 src/Omni.SGTAutoShout/   → Modules/SGTAutoShout.dll
 src/Omni.SGTTitleSearch/ → Modules/SGTTitleSearch.dll
+src/Omni.SGTEngineSwitch/   → Modules/SGTEngineSwitch.dll
+src/Omni.SGTQuickDiscard/   → Modules/SGTQuickDiscard.dll
+src/Omni.SGTGilLedger/      → Modules/SGTGilLedger.dll
+src/Omni.SGTProductionBox/  → Modules/SGTProductionBox.dll
 ```
 
 一条命令编译清单里的所有 DLL、跑契约预检、重算 SHA256：
