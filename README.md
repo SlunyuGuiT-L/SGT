@@ -1,6 +1,6 @@
 # SGT 的 Omni 在线模块
 
-这个仓库同时发布六个 Omni Toolbox 在线模块：
+这个仓库同时发布七个 Omni Toolbox 在线模块：
 
 | 模块 | InternalName | 说明 |
 |---|---|---|
