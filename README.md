@@ -10,6 +10,7 @@
 | SGT 快速丢弃 | `SGTQuickDiscard` | 背包网格框选丢弃、垃圾列表、热键清包 |
 | SGT 金币账簿 | `SGTGilLedger` | 自动记录金币收支并按场景归类 |
 | SGT 生产规划 | `SGTProductionBox` | 多清单生产规划：配方树、材料分类、一键 Artisan 制作 |
+| SGT AE3 自动加载 | `SGTEngineAutoLoad` | 自动加载 AEAssist V3，并用已保存的卡密连接验证服务器 |
 
 ## 安装
 
@@ -109,6 +110,17 @@ https://github.com/SlunyuGuiT-L/SGT
 
 ---
 
+# SGT AE3 自动加载（SGTEngineAutoLoad）
+
+启用后自动加载本机安装的 AEAssist V3（默认 `D:\D01\03\AEAssistCNVersion\AEAssist\AEAssist.dll`，可用环境变量 `AEASSIST3_DIR` 覆盖），角色登录后用 `pluginConfigs\AEAssistV3.json` 里保存的卡密自动连接验证服务器。验证成功后 AE3 标题栏显示「已连接」。
+
+- 需要本机已经安装 AEAssist V3 本体。
+- 与独立插件 `AEAssistV3`（AE3AutoLoader）二选一：如果卫月里已经加载了 `AEAssistV3` 插件，本模块会跳过，不再重复加载。
+- 模块内部通过 `IDalamudPluginInterface` 代理把 AE3 的配置读写固定到 `AEAssistV3.json`，不会改动 OmniToolbox 自己的配置。
+- 卡密无效或网络失败时，AE3 会停在验证页并显示服务器错误。
+
+---
+
 # 构建与发布
 
 每个模块对应一个工程和 `Modules/` 里的一个 DLL：
@@ -120,6 +132,7 @@ src/Omni.SGTEngineSwitch/   → Modules/SGTEngineSwitch.dll
 src/Omni.SGTQuickDiscard/   → Modules/SGTQuickDiscard.dll
 src/Omni.SGTGilLedger/      → Modules/SGTGilLedger.dll
 src/Omni.SGTProductionBox/  → Modules/SGTProductionBox.dll
+src/Omni.SGTEngineAutoLoad/ → Modules/SGTEngineAutoLoad.dll
 ```
 
 一条命令编译清单里的所有 DLL、跑契约预检、重算 SHA256：
