@@ -96,22 +96,6 @@
           "Description": "多清单生产规划：配方树、材料分类、一键 Artisan 制作。"
         }
       }
-    },
-    {
-      "InternalName": "SGTEngineAutoLoad",
-      "Author": "SGT",
-      "RepositoryURL": "https://github.com/SlunyuGuiT-L/SGT",
-      "Version": "1.0.0",
-      "ApiVersion": 1,
-      "MinimumOmniVersion": "1.2.0.5",
-      "File": "Modules/SGTEngineAutoLoad.dll",
-      "Sha256": "678942E538B7A1E612AE6AD306A98FC4DDE8DBF478BC3AFAE5EEDFC035D075D5",
-      "Localization": {
-        "Source": {
-          "Title": "SGT AE3 自动加载",
-          "Description": "启用后自动加载 AEAssist V3，并用已保存的卡密连接验证服务器；需要 AEAssist V3 文件（目录可用 AEASSIST3_DIR 指定）。"
-        }
-      }
     }
   ]
 }
